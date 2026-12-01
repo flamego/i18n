@@ -1,12 +1,12 @@
 module github.com/flamego/i18n
 
-go 1.26
+go 1.26.0
 
 require (
 	github.com/flamego/flamego v1.14.1
 	github.com/pkg/errors v0.9.1
 	github.com/stretchr/testify v1.12.1
-	golang.org/x/text v0.27.0
+	golang.org/x/text v0.44.0
 	unknwon.dev/i18n v1.0.1
 )
 
@@ -30,7 +30,7 @@ require (
 	github.com/xo/terminfo v0.0.0-20220910002029-abceb7e1c41e // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	golang.org/x/exp v0.0.0-20231006140011-7918f672742d // indirect
-	golang.org/x/sync v0.18.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.46.0 // indirect
 	gopkg.in/ini.v1 v1.64.0 // indirect
 )
